@@ -1,0 +1,5 @@
+{
+  "name": "Nur Player",
+  "description": "An automated Islamic prayer-time audio player that schedules playlists to finish exactly when prayer begins.",
+  "requestFramePermissions": ["geolocation"]
+}
